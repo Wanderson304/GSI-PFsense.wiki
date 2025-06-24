@@ -3,7 +3,7 @@
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
 
  1.0 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) - OK <br>
- 1.0 - [PFSense 2.7.2](https://www.youtube.com/watch?v=Mp6GCkaeeO8&list=PLozhsZB1lLUOnT2ROgDFGuTq69tqOK36s) - Aula - 06 - ... <br>
+ 1.0 - [PFSense 2.7.2](https://www.youtube.com/watch?v=Mp6GCkaeeO8&list=PLozhsZB1lLUOnT2ROgDFGuTq69tqOK36s) - Aula - 10 - 11:00 <br>
  2.0 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/) <br>
  2.1 - [Desmistificando VLANs](https://vlans.alosuporte.com.br/) <br>
  3.0 - [Domine o pfSense do ZERO](https://pfsense.alosuporte.com.br/?fbclid=PAZXh0bgNhZW0CMTEAAaZdMupPUzGCw9tStP3dmssMoh2FNLdNtLP3MSjYTZghBUgTRhhVRqejBvc_aem_aUQOffOCkNVfH8cNCwrEjQ) <br>
