@@ -14,13 +14,13 @@ Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-d
 
 _Outros_
 
+[COMO CONFIGURAR o Dashboard do pfSENSE](https://www.youtube.com/watch?v=UNTJCZpN_-4&list=PLozhsZB1lLUOnT2ROgDFGuTq69tqOK36s&index=10) - [[TOP]] <br>
 [Como Instalar o pfSense Firewall em 2022](https://www.youtube.com/watch?v=AJUE_YatUTg) - [[TOP]]<br>
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
 [pfSense 2.5.1 - Wireguard fora + Certificação pfSense + Treinamento NETWORKPRO](https://www.youtube.com/watch?v=YWt3fB8mZbs&list=PL3Sj98RICiBGJnypyKjfkQdGxxDbXgh3l) <br>
 [BM4A+ PfSense + Instalação e configuração](https://www.youtube.com/watch?v=ZaTY_ZuakVA) <br>
 [Instalação Firewall Pfsense no Azure](https://jadsonalves.com.br/instalacao-firewall-pfsense-no-azure/) <br>
 [LIVE #025| pfSense configurando do zero | Parte 2](https://www.youtube.com/watch?v=wZ0CmT5DaBw) - [[TOP]]<br>
-
 [firewall como serviço](https://www.youtube.com/watch?v=b-DSK6vSHM4&list=PL3Sj98RICiBHySLppDPfK1hnTnTErDuD_) <br>
 
 [VPN pfSense](https://www.youtube.com/watch?v=ajblvp5Rr6M&list=PL3Sj98RICiBEims77kfzRnh4vb4DbqlKM) <br>
